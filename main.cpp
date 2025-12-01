@@ -83,10 +83,10 @@ int main(int argc, char *argv[]) {
   init_vec(n, A, b);
 
   double residual = calc_residual(n, A, b, x);
-  cout << "Невязка: " << scientific << setprecision(3) << residual << endl;
+  cout << "Невязка: " << scientific << setprecision(1) << residual << endl;
 
   double error = calc_error(n, x);
-  cout << "Ошибка: " << scientific << setprecision(3) << error << endl;
+  cout << "Ошибка: " << scientific << setprecision(1) << error << endl;
 
   delete[] A;
   delete[] b;

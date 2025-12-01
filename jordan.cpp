@@ -19,9 +19,9 @@ int solve_jordan(int n, double *A, double *b, double *x) {
       }
     }
 
-    if (max_val < 1e-15) {
-      return 0;
-    }
+    // if (max_val < 1e-15) {
+    //   return 0;
+    // }
 
     // переставляем строки
     if (pivot != k) {
